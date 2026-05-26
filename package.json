@@ -1,5 +1,5 @@
 {
-  "name": "pi-restore-palette",
+  "name": "pi-claude-code-restore",
   "version": "0.1.0",
   "description": "Searchable restore, jump, fork, and label palette for Pi sessions.",
   "license": "MIT",
@@ -16,12 +16,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ismailsaleekh/pi-restore-palette.git"
+    "url": "git+https://github.com/ismailsaleekh/pi-claude-code-restore.git"
   },
   "bugs": {
-    "url": "https://github.com/ismailsaleekh/pi-restore-palette/issues"
+    "url": "https://github.com/ismailsaleekh/pi-claude-code-restore/issues"
   },
-  "homepage": "https://github.com/ismailsaleekh/pi-restore-palette#readme",
+  "homepage": "https://github.com/ismailsaleekh/pi-claude-code-restore#readme",
   "files": [
     "extensions/",
     "README.md",

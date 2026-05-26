@@ -1,11 +1,11 @@
-# pi-restore-palette
+# pi-claude-code-restore
 
 Searchable restore, jump, fork, and label palette for [Pi](https://pi.dev/) sessions.
 
 ## Install
 
 ```bash
-pi install npm:pi-restore-palette
+pi install npm:pi-claude-code-restore
 ```
 
 Then reload Pi:
