@@ -1,0 +1,39 @@
+{
+  "name": "pi-restore-palette",
+  "version": "0.1.0",
+  "description": "Searchable restore, jump, fork, and label palette for Pi sessions.",
+  "license": "MIT",
+  "author": "Ismail <ismailsalikhodjaev@gmail.com>",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "restore",
+    "session",
+    "palette",
+    "tui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ismailsaleekh/pi-restore-palette.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ismailsaleekh/pi-restore-palette/issues"
+  },
+  "homepage": "https://github.com/ismailsaleekh/pi-restore-palette#readme",
+  "files": [
+    "extensions/",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
